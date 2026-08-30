@@ -1,0 +1,169 @@
+.nav-header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 24px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.light-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.dark-header {
+  background-color: #182030;
+  border-bottom: 1px solid #2d3748;
+}
+
+.nav-content {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.website-logo {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.theme-toggle-btn {
+  background: transparent;
+  border: 1px solid #cbd5e1;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dark-header .theme-toggle-btn {
+  border-color: #475569;
+}
+
+.theme-toggle-btn:hover {
+  background-color: rgba(14, 165, 233, 0.1);
+  border-color: #0ea5e9;
+}
+
+.theme-icon {
+  font-size: 18px;
+}
+
+.sun {
+  color: #f59e0b;
+}
+
+.moon {
+  color: #475569;
+}
+
+.profile-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background-color: #f1f5f9;
+}
+
+.dark-header .profile-badge {
+  background-color: #26334d;
+}
+
+.avatar-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #0ea5e9;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-icon {
+  font-size: 14px;
+}
+
+.profile-username {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  text-transform: capitalize;
+}
+
+.dark-header .profile-username {
+  color: #f8fafc;
+}
+
+.logout-desktop-btn {
+  background-color: #0ea5e9;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.logout-desktop-btn:hover {
+  background-color: #0284c7;
+}
+
+.logout-mobile-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #0ea5e9;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .logout-desktop-btn {
+    display: none;
+  }
+  .logout-mobile-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .profile-username {
+    display: none;
+  }
+  .profile-badge {
+    padding: 4px;
+    background: transparent;
+  }
+  .dark-header .profile-badge {
+    background: transparent;
+  }
+}

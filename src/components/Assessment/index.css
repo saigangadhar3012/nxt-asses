@@ -1,0 +1,86 @@
+.assessment-container {
+  min-height: calc(100vh - 65px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 24px;
+  transition: background-color 0.3s ease;
+}
+
+.light-assessment {
+  background-color: #f8fafc;
+}
+
+.dark-assessment {
+  background-color: #0f172a;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  width: 100%;
+}
+
+.failure-view-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 48px 24px;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.failure-image {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  margin-bottom: 24px;
+}
+
+.failure-heading {
+  font-family: 'Roboto', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.dark-assessment .failure-heading {
+  color: #f8fafc;
+}
+
+.failure-description {
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  color: #64748b;
+  margin-top: 0;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.dark-assessment .failure-description {
+  color: #cbd5e1;
+}
+
+.retry-button {
+  background-color: #0ea5e9;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.retry-button:hover {
+  background-color: #0284c7;
+}

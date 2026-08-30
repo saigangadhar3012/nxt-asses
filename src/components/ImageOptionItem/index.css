@@ -1,0 +1,45 @@
+.image-option-item {
+  list-style-type: none;
+  width: calc(50% - 10px);
+  margin-bottom: 20px;
+}
+
+@media screen and (max-width: 600px) {
+  .image-option-item {
+    width: 100%;
+  }
+}
+
+.image-option-container {
+  width: 100%;
+  padding: 12px;
+  background-color: #f8fafc;
+  border: 3px solid #e2e8f0;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.dark-theme .image-option-container {
+  background-color: #0f172a;
+  border-color: #334155;
+}
+
+.image-option-container:hover {
+  border-color: #0ea5e9;
+}
+
+.selected-image-option {
+  border-color: #0ea5e9 !important;
+  background-color: rgba(14, 165, 233, 0.1) !important;
+  box-shadow: 0px 4px 12px rgba(14, 165, 233, 0.3);
+}
+
+.option-image {
+  max-width: 100%;
+  height: 120px;
+  object-fit: contain;
+}

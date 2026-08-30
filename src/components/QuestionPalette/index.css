@@ -1,0 +1,122 @@
+.question-palette-container {
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.dark-theme .question-palette-container {
+  background-color: #1e293b;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.counts-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.count-badge {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 8px;
+  border-radius: 8px;
+}
+
+.answered-badge {
+  background-color: rgba(14, 165, 233, 0.1);
+  border: 1px solid rgba(14, 165, 233, 0.3);
+}
+
+.unanswered-badge {
+  background-color: #f1f5f9;
+  border: 1px solid #cbd5e1;
+}
+
+.dark-theme .unanswered-badge {
+  background-color: #0f172a;
+  border-color: #334155;
+}
+
+.count-number {
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0ea5e9;
+}
+
+.unanswered-badge .count-number {
+  color: #64748b;
+}
+
+.dark-theme .unanswered-badge .count-number {
+  color: #94a3b8;
+}
+
+.count-label {
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #475569;
+  margin-top: 2px;
+}
+
+.dark-theme .count-label {
+  color: #cbd5e1;
+}
+
+.palette-grid-container {
+  margin-bottom: 24px;
+}
+
+.palette-heading {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.dark-theme .palette-heading {
+  color: #f8fafc;
+}
+
+.question-numbers-list {
+  padding-left: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.submit-assessment-btn {
+  width: 100%;
+  height: 44px;
+  background-color: #0ea5e9;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.submit-assessment-btn:hover {
+  background-color: #0284c7;
+}
+
+@media screen and (max-width: 900px) {
+  .question-palette-container {
+    max-width: 100%;
+  }
+}

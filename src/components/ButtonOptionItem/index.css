@@ -1,0 +1,35 @@
+.button-option-item {
+  list-style-type: none;
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.option-button {
+  width: 100%;
+  text-align: left;
+  padding: 14px 20px;
+  background-color: #f1f5f9;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dark-theme .option-button {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+.option-button:hover {
+  border-color: #cbd5e1;
+}
+
+.selected-button {
+  background-color: #0ea5e9 !important;
+  color: #ffffff !important;
+  border-color: #0284c7 !important;
+  font-weight: 600;
+}

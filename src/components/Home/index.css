@@ -1,0 +1,128 @@
+.home-container {
+  min-height: calc(100vh - 65px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 24px;
+  transition: background-color 0.3s ease;
+}
+
+.light-home {
+  background-color: #f8fafc;
+}
+
+.dark-home {
+  background-color: #0f172a;
+}
+
+.home-content {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 48px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.dark-home .home-content {
+  background-color: #1e293b;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.instructions-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.instructions-heading {
+  font-family: 'Roboto', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.dark-home .instructions-heading {
+  color: #f8fafc;
+}
+
+.instructions-list {
+  padding-left: 20px;
+  margin-bottom: 36px;
+}
+
+.instruction-item {
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #475569;
+  margin-bottom: 12px;
+}
+
+.dark-home .instruction-item {
+  color: #cbd5e1;
+}
+
+.instruction-bold {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.dark-home .instruction-bold {
+  color: #38bdf8;
+}
+
+.start-assessment-btn {
+  align-self: flex-start;
+  background-color: #0ea5e9;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.start-assessment-btn:hover {
+  background-color: #0284c7;
+  transform: translateY(-1px);
+}
+
+.home-image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.assessment-image {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  object-fit: contain;
+}
+
+@media screen and (max-width: 900px) {
+  .home-content {
+    flex-direction: column-reverse;
+    padding: 32px 24px;
+    gap: 32px;
+  }
+  .assessment-image {
+    max-width: 300px;
+  }
+  .start-assessment-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

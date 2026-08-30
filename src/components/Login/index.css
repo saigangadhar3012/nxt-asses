@@ -1,0 +1,300 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  transition: background-color 0.3s ease;
+  position: relative;
+}
+
+.light-login {
+  background-color:#2596be;
+}
+
+.dark-login {
+  background-color: #0f172a;
+}
+
+.login-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.08);
+  padding: 40px 32px;
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dark-login .login-card {
+  background-color: #1e293b;
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.login-website-logo {
+  height: 48px;
+  width: auto;
+  margin-bottom: 28px;
+}
+
+.form-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.label-forgot-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.input-label {
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #475569;
+  margin-bottom: 6px;
+  letter-spacing: 0.5px;
+}
+
+.dark-login .input-label {
+  color: #94a3b8;
+}
+
+.forgot-password-link {
+  background: transparent;
+  border: none;
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #0ea5e9;
+  cursor: pointer;
+  padding: 0;
+}
+
+.forgot-password-link:hover {
+  text-decoration: underline;
+}
+
+.username-input-field,
+.password-input-field {
+  height: 40px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 0px 14px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  color: #1e293b;
+  background-color: #ffffff;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.dark-login .username-input-field,
+.dark-login .password-input-field {
+  background-color: #0f172a;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+.username-input-field:focus,
+.password-input-field:focus {
+  border-color: #0ea5e9;
+}
+
+.show-password-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.checkbox-input {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  cursor: pointer;
+  accent-color: #0ea5e9;
+}
+
+.show-password-label {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  color: #334155;
+  cursor: pointer;
+}
+
+.dark-login .show-password-label {
+  color: #cbd5e1;
+}
+
+.login-button {
+  height: 42px;
+  background-color: #0ea5e9;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.login-button:hover {
+  background-color: #0284c7;
+}
+
+.error-message {
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  color: #ef4444;
+  margin-top: 12px;
+  margin-bottom: 0px;
+}
+
+.register-link-container {
+  margin-top: 24px;
+}
+
+.register-link-text {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+}
+
+.dark-login .register-link-text {
+  color: #cbd5e1;
+}
+
+.register-link {
+  color: #0ea5e9;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(15, 23, 42, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal-content {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 28px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.dark-modal {
+  background-color: #1e293b;
+  color: #f8fafc;
+}
+
+.modal-title {
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.modal-subtitle {
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.dark-modal .modal-subtitle {
+  color: #cbd5e1;
+}
+
+.modal-input {
+  width: 100%;
+  height: 40px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 0 12px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  margin-bottom: 16px;
+  outline: none;
+}
+
+.dark-modal .modal-input {
+  background-color: #0f172a;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+.modal-success-msg {
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  color: #22c55e;
+  margin-bottom: 16px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.modal-cancel-btn {
+  background-color: #f1f5f9;
+  color: #475569;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.dark-modal .modal-cancel-btn {
+  background-color: #334155;
+  color: #cbd5e1;
+}
+
+.modal-submit-btn {
+  background-color: #0ea5e9;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.modal-submit-btn:hover {
+  background-color: #0284c7;
+}
